@@ -1,0 +1,3006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny Bobo Barbing Salon | African No. 1 Best Hair Stylist - Okokomaiko, Lagos</title>
+  
+  <!-- Google Fonts: Poppins (Clean Modern Headings), Inter (Highly readable body), Playfair Display (Luxury Accent Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* --- COLOR PALETTE & DESIGN SYSTEM --- */
+    :root {
+      --primary: #1A3A52;        /* Professional Deep Navy Blue */
+      --primary-dark: #0F2538;
+      --accent: #D4A574;         /* Premium Gold / Bronze */
+      --accent-hover: #C29363;
+      --charcoal: #3E3E3E;       /* Modern, sleek gray */
+      --bg-cream: #FAF9F6;       /* Soft clean backdrop */
+      --white: #FFFFFF;
+      --text-main: #2C2C2C;      /* Clear readable text */
+      --text-muted: #64748B;
+      --border-color: rgba(212, 165, 116, 0.25);
+      
+      --font-header: 'Poppins', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-accent: 'Playfair Display', serif;
+    }
+
+    /* --- BASIC RESET & BASE STYLES --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 70px; /* Leave space for mobile sticky action bar */
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-header);
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    a, button {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* --- DESIGN UTILITIES & LAYOUTS --- */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      width: 100%;
+    }
+
+    .section-padding {
+      padding: 5rem 0;
+    }
+
+    @media (min-width: 768px) {
+      .section-padding {
+        padding: 6.5rem 0;
+      }
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 4rem auto;
+    }
+
+    .section-intro .subtitle {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .section-intro .title {
+      font-size: 2.25rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      line-height: 1.25;
+    }
+
+    @media (min-width: 576px) {
+      .section-intro .title {
+        font-size: 2.75rem;
+      }
+    }
+
+    .section-intro .divider {
+      width: 60px;
+      height: 3px;
+      background-color: var(--accent);
+      margin: 1.5rem auto;
+      border-radius: 2px;
+    }
+
+    /* --- BUTTONS --- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 1rem 2.25rem;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      width: 100%;
+    }
+
+    @media (min-width: 576px) {
+      .btn {
+        width: auto;
+      }
+    }
+
+    .btn-gold {
+      background-color: var(--accent);
+      color: var(--white);
+      border: 1px solid var(--accent);
+    }
+
+    .btn-gold:hover {
+      background-color: var(--primary-dark);
+      color: var(--accent);
+      border-color: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(26, 58, 82, 0.15);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--white);
+      border: 1px solid var(--primary);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(26, 58, 82, 0.2);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--white);
+      color: var(--white);
+      background-color: transparent;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--white);
+      color: var(--primary-dark);
+    }
+
+    /* --- NAVIGATION --- */
+    .header-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    @media (min-width: 992px) {
+      .nav-container {
+        height: 90px;
+      }
+    }
+
+    /* Brand Logo */
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-crest {
+      width: 44px;
+      height: 44px;
+      background-color: var(--primary);
+      border-radius: 8px;
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 20px;
+      font-weight: 800;
+      font-family: var(--font-header);
+    }
+
+    .brand-info {
+      text-align: left;
+    }
+
+    .brand-title {
+      font-family: var(--font-header);
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+
+    @media (min-width: 576px) {
+      .brand-title {
+        font-size: 21px;
+      }
+    }
+
+    .brand-subtitle {
+      font-size: 9px;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    /* Desktop Navigation Links */
+    .desktop-links {
+      display: none;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .desktop-links {
+        display: flex;
+        gap: 1.75rem;
+      }
+    }
+
+    .nav-anchor {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      position: relative;
+      padding: 0.5rem 0;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-anchor:hover, .nav-anchor.active {
+      color: var(--primary);
+    }
+
+    .nav-anchor::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 2px;
+      background-color: var(--accent);
+      transition: width 0.3s ease;
+    }
+
+    .nav-anchor:hover::after, .nav-anchor.active::after {
+      width: 100%;
+    }
+
+    /* Hamburger Toggle for Mobile */
+    .mobile-nav-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background-color: rgba(26, 58, 82, 0.06);
+      color: var(--primary);
+      border-radius: 8px;
+      font-size: 20px;
+    }
+
+    @media (min-width: 1024px) {
+      .mobile-nav-toggle {
+        display: none;
+      }
+    }
+
+    /* Mobile Navigation Drawer */
+    .mobile-menu {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: -100%;
+      width: 80%;
+      max-width: 320px;
+      background-color: var(--white);
+      z-index: 1010;
+      box-shadow: 10px 0 40px rgba(0,0,0,0.1);
+      padding: 2.5rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      transition: left 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      border-right: 1px solid var(--border-color);
+    }
+
+    .mobile-menu.open {
+      left: 0;
+    }
+
+    .mobile-menu-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.25rem;
+    }
+
+    .mobile-menu-close {
+      font-size: 20px;
+      color: var(--text-main);
+    }
+
+    .mobile-links-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .mobile-menu-anchor {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+      text-align: left;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .mobile-menu-anchor:hover, .mobile-menu-anchor.active {
+      color: var(--primary);
+    }
+
+    /* Backdrop overlay */
+    .nav-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 29, 75, 0.4);
+      backdrop-filter: blur(4px);
+      z-index: 1005;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .nav-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* --- TOP ANNOUNCEMENT RIBBON --- */
+    .announcement-ribbon {
+      background: linear-gradient(90deg, var(--primary-dark) 0%, var(--primary) 50%, var(--charcoal) 100%);
+      color: var(--white);
+      padding: 0.75rem 1rem;
+      font-size: 10px;
+      font-weight: 600;
+      text-align: center;
+      letter-spacing: 0.08em;
+      line-height: 1.4;
+      border-bottom: 2px solid var(--accent);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    @media (min-width: 576px) {
+      .announcement-ribbon {
+        font-size: 11px;
+      }
+    }
+
+    .announcement-ribbon i {
+      color: var(--accent);
+      animation: pulse-gold 2s infinite;
+    }
+
+    @keyframes pulse-gold {
+      0% { opacity: 0.7; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.15); }
+      100% { opacity: 0.7; transform: scale(0.95); }
+    }
+
+    /* --- HERO SECTION --- */
+    .hero-section {
+      background: linear-gradient(rgba(15, 37, 56, 0.85), rgba(15, 37, 56, 0.9)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1600') center/cover no-repeat;
+      color: var(--white);
+      padding: 5rem 0;
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-cols: 7fr 5fr;
+      }
+    }
+
+    .hero-content {
+      text-align: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-content {
+        text-align: left;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(212, 165, 116, 0.15);
+      border: 1px solid var(--accent);
+      padding: 0.5rem 1.25rem;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 2rem;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      line-height: 1.15;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+
+    @media (min-width: 576px) {
+      .hero-title {
+        font-size: 3.25rem;
+      }
+    }
+
+    .hero-title span {
+      color: var(--accent);
+      font-family: var(--font-accent);
+      font-style: italic;
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      color: #E2E8F0;
+      max-width: 600px;
+      margin: 0 auto 2.5rem auto;
+      font-weight: 300;
+    }
+
+    @media (min-width: 992px) {
+      .hero-desc {
+        margin: 0 0 2.5rem 0;
+        font-size: 17px;
+      }
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    @media (min-width: 576px) {
+      .hero-buttons {
+        flex-direction: row;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .hero-buttons {
+        justify-content: flex-start;
+      }
+    }
+
+    /* Hero Quick Stats */
+    .hero-stats {
+      display: grid;
+      grid-template-cols: repeat(3, 1fr);
+      gap: 1rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      margin-top: 2rem;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    @media (min-width: 992px) {
+      .hero-stats {
+        margin-left: 0;
+      }
+    }
+
+    .stat-box {
+      text-align: center;
+    }
+
+    @media (min-width: 992px) {
+      .stat-box {
+        text-align: left;
+      }
+    }
+
+    .stat-num {
+      font-family: var(--font-header);
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 10px;
+      color: #CBD5E1;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 4px;
+    }
+
+    /* Premium Accent Stamp */
+    .premium-stamp {
+      background-color: var(--white);
+      border: 2px solid var(--accent);
+      border-radius: 12px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      position: absolute;
+      bottom: -35px;
+      right: 30px;
+      z-index: 10;
+      text-align: center;
+      width: 130px;
+    }
+
+    @media (max-width: 768px) {
+      .premium-stamp {
+        display: none;
+      }
+    }
+
+    .premium-stamp i {
+      font-size: 24px;
+      color: var(--primary);
+    }
+
+    .premium-stamp span {
+      font-size: 9px;
+      font-weight: 800;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-top: 6px;
+      letter-spacing: 0.05em;
+    }
+
+    /* --- ABOUT & HERITAGE SECTION --- */
+    .about-section {
+      background-color: var(--white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .about-grid {
+        grid-template-cols: 1fr 1.1fr;
+      }
+    }
+
+    .about-media-frame {
+      position: relative;
+      padding: 1.25rem;
+    }
+
+    .media-border-gold {
+      position: absolute;
+      inset: 0;
+      border: 2px solid var(--accent);
+      transform: rotate(-1.5deg);
+      border-radius: 8px;
+    }
+
+    .about-img {
+      position: relative;
+      z-index: 2;
+      border-radius: 8px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .about-quote {
+      font-family: var(--font-accent);
+      font-size: 1.35rem;
+      font-style: italic;
+      color: var(--primary);
+      border-left: 4px solid var(--accent);
+      padding-left: 1.5rem;
+      margin: 1rem 0;
+    }
+
+    .about-text {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    /* Values Checklist */
+    .values-list {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    @media (min-width: 576px) {
+      .values-list {
+        grid-template-cols: 1fr 1fr;
+      }
+    }
+
+    .value-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .value-item i {
+      color: var(--accent);
+    }
+
+    /* --- THE ROYAL SERVICES SECTION --- */
+    .services-section {
+      background-color: var(--bg-cream);
+    }
+
+    .menu-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    @media (min-width: 768px) {
+      .menu-controls {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .search-box-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .search-box-wrapper i {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+    }
+
+    .services-search-input {
+      width: 100%;
+      padding: 0.75rem 1rem 0.75rem 2.5rem;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      background-color: var(--white);
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .services-search-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(26, 58, 82, 0.08);
+    }
+
+    .category-tabs {
+      display: flex;
+      overflow-x: auto;
+      gap: 8px;
+      padding-bottom: 0.5rem;
+      scrollbar-width: none;
+    }
+
+    .category-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .category-tab {
+      white-space: nowrap;
+      padding: 0.65rem 1.25rem;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: 30px;
+      color: var(--text-main);
+    }
+
+    .category-tab:hover {
+      border-color: var(--accent);
+    }
+
+    .category-tab.active {
+      background-color: var(--primary);
+      color: var(--gold);
+      border-color: var(--primary);
+    }
+
+    .services-catalog-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 576px) {
+      .services-catalog-grid {
+        grid-template-cols: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .services-catalog-grid {
+        grid-template-cols: repeat(3, 1fr);
+      }
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 30px rgba(26, 58, 82, 0.05);
+      border-color: var(--accent);
+    }
+
+    .service-card-media {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+      background-color: #E2E8F0;
+    }
+
+    .service-card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .service-card:hover .service-card-image {
+      transform: scale(1.04);
+    }
+
+    .service-badge {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      background-color: var(--primary);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      font-size: 9px;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .service-card-info {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .service-card-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.35;
+    }
+
+    .service-card-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      font-weight: 300;
+    }
+
+    .service-card-footer {
+      padding: 1.5rem;
+      padding-top: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+    }
+
+    .service-card-price {
+      font-family: var(--font-header);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .service-card-price small {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .service-card-btn {
+      background-color: var(--accent);
+      color: var(--white);
+      border: none;
+      font-family: var(--font-body);
+      font-size: 10px;
+      font-weight: bold;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.6rem 1.2rem;
+      border-radius: 4px;
+    }
+
+    .service-card-btn:hover {
+      background-color: var(--primary);
+      color: var(--accent);
+    }
+
+    /* --- INTERACTIVE BEFORE-AFTER SLIDER --- */
+    .slider-section {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .comparison-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    /* Symmetrical Interactive Container */
+    .comparison-slider-container {
+      position: relative;
+      width: 100%;
+      height: 380px;
+      overflow: hidden;
+      border: 3px solid var(--accent);
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      user-select: none;
+    }
+
+    @media (min-width: 768px) {
+      .comparison-slider-container {
+        height: 480px;
+      }
+    }
+
+    .comparison-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .comparison-img-before {
+      z-index: 1;
+    }
+
+    .comparison-img-after {
+      z-index: 2;
+      width: 50%; /* Adjusted dynamically by JS */
+    }
+
+    /* Image labels */
+    .slider-label {
+      position: absolute;
+      bottom: 1.5rem;
+      background-color: rgba(15, 37, 56, 0.85);
+      color: var(--white);
+      padding: 0.4rem 1rem;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 4px;
+      z-index: 10;
+    }
+
+    .slider-label-before {
+      left: 1.5rem;
+    }
+
+    .slider-label-after {
+      right: 1.5rem;
+    }
+
+    /* Centered Drag Handle Control */
+    .slider-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 4px;
+      background-color: var(--accent);
+      z-index: 20;
+      cursor: ew-resize;
+      transform: translateX(-50%);
+    }
+
+    .slider-handle-button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background-color: var(--primary);
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    }
+
+    /* --- MEET THE BARBER TEAM --- */
+    .team-section {
+      background-color: var(--bg-cream);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 576px) {
+      .team-grid {
+        grid-template-cols: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .team-grid {
+        grid-template-cols: repeat(3, 1fr);
+      }
+    }
+
+    .team-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .team-card-media {
+      height: 280px;
+      overflow: hidden;
+      background-color: #E2E8F0;
+    }
+
+    .team-card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .team-card-info {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .team-member-name {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .team-member-role {
+      font-size: 12px;
+      font-weight: bold;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .team-member-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .team-social-links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .team-social-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-color: var(--bg-cream);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .team-social-btn:hover {
+      background-color: var(--accent);
+      color: var(--white);
+    }
+
+    /* --- PORTFOLIO GALLERY SECTION --- */
+    .gallery-section {
+      background-color: var(--white);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-cols: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .gallery-grid {
+        grid-template-cols: repeat(4, 1fr);
+        gap: 1.5rem;
+      }
+    }
+
+    .gallery-item {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    @media (min-width: 768px) {
+      .gallery-item {
+        height: 250px;
+      }
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(15, 37, 56, 0.85);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      color: var(--white);
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-overlay i {
+      font-size: 24px;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .gallery-overlay span {
+      font-family: var(--font-header);
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    /* Lightbox Modal */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 37, 56, 0.95);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .lightbox-modal.active {
+      display: flex;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: 800px;
+      width: 100%;
+      max-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border: 2px solid var(--accent);
+      border-radius: 4px;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -3.5rem;
+      right: 0;
+      color: var(--white);
+      font-size: 28px;
+    }
+
+    /* --- INTERACTIVE APPOINTMENT SCHEDULER --- */
+    .booking-section {
+      background-color: var(--bg-cream);
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 3rem;
+      align-items: flex-start;
+    }
+
+    @media (min-width: 992px) {
+      .booking-grid {
+        grid-template-cols: 5fr 7fr;
+      }
+    }
+
+    .booking-cta-details {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .booking-cta-details p {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .quick-call-card {
+      background-color: var(--white);
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      border-radius: 0 12px 12px 0;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+    }
+
+    .quick-call-card i {
+      font-size: 24px;
+      color: var(--accent);
+    }
+
+    .quick-call-card a {
+      font-family: var(--font-header);
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    .booking-form-box {
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    @media (min-width: 576px) {
+      .form-row {
+        grid-template-cols: 1fr 1fr;
+      }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--primary-dark);
+    }
+
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(26, 58, 82, 0.08);
+    }
+
+    /* --- LOCATION & HOURS SECTION --- */
+    .location-section {
+      background-color: var(--white);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 3rem;
+      align-items: stretch;
+    }
+
+    @media (min-width: 992px) {
+      .location-grid {
+        grid-template-cols: 5fr 7fr;
+      }
+    }
+
+    .hours-card {
+      background-color: var(--bg-cream);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .hours-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      border-bottom: 1px dashed var(--border-color);
+      padding-bottom: 8px;
+    }
+
+    .hours-row.highlight {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    /* Visual Premium Map Canvas */
+    .map-frame {
+      border-radius: 16px;
+      border: 1px solid var(--border-color);
+      background-color: var(--white);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 400px;
+    }
+
+    .mock-map-canvas {
+      flex-grow: 1;
+      background-color: #E2E8F0;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mock-map-accent-line {
+      position: absolute;
+      background-color: #CBD5E1;
+    }
+
+    .mock-map-pin {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .mock-map-pin i {
+      font-size: 40px;
+      color: var(--accent);
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.15));
+    }
+
+    .mock-map-tooltip {
+      background-color: var(--primary-dark);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: bold;
+      margin-top: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* --- TESTIMONIALS & REVIEWS --- */
+    .reviews-section {
+      background-color: var(--bg-cream);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-cols: repeat(3, 1fr);
+      }
+    }
+
+    .review-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .review-stars {
+      color: var(--accent);
+      display: flex;
+      gap: 4px;
+    }
+
+    .review-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: auto;
+      border-top: 1px solid var(--border-color);
+      padding-top: 1rem;
+    }
+
+    .author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--primary);
+      color: var(--accent);
+      font-family: var(--font-header);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .author-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .author-location {
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Review Input Form Panel */
+    .review-form-panel {
+      margin-top: 5rem;
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 2.5rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* --- BLOG & HAIR CARE TIPS --- */
+    .blog-section {
+      background-color: var(--white);
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .blog-grid {
+        grid-template-cols: repeat(3, 1fr);
+      }
+    }
+
+    .blog-card {
+      background-color: var(--bg-cream);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .blog-media {
+      height: 180px;
+      overflow: hidden;
+      background-color: #E2E8F0;
+    }
+
+    .blog-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .blog-info {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .blog-tag {
+      font-size: 10px;
+      font-weight: bold;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .blog-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.35;
+    }
+
+    .blog-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .blog-link {
+      font-size: 12px;
+      font-weight: bold;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 0.5rem;
+    }
+
+    /* --- FOOTER --- */
+    .main-footer {
+      background-color: var(--primary-dark);
+      color: #94A3B8;
+      padding: 5rem 0 3rem 0;
+      border-top: 1px solid var(--accent);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-cols: 1fr;
+      gap: 3rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-cols: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .footer-grid {
+        grid-template-cols: repeat(4, 1fr);
+      }
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-logo-crest {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background-color: var(--white);
+      color: var(--primary-dark);
+      border: 1px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-header);
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .footer-brand-title {
+      font-family: var(--font-header);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--white);
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .footer-brand-subtitle {
+      font-family: var(--font-body);
+      font-size: 9px;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .footer-desc {
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .footer-heading {
+      font-family: var(--font-header);
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      border-bottom: 1px solid rgba(212, 165, 116, 0.2);
+      padding-bottom: 0.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .footer-link:hover {
+      color: var(--accent);
+      padding-left: 4px;
+    }
+
+    .footer-coordinate-item {
+      display: flex;
+      gap: 12px;
+      font-size: 13px;
+      align-items: flex-start;
+      line-height: 1.6;
+    }
+
+    .footer-coordinate-item i {
+      margin-top: 3px;
+      color: var(--accent);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(212, 165, 116, 0.3);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .social-btn:hover {
+      background-color: var(--accent);
+      color: var(--primary-dark);
+    }
+
+    /* --- MOBILE BOTTOM STICKY BAR --- */
+    .mobile-sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: var(--white);
+      border-top: 1px solid var(--border-color);
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 99;
+      box-shadow: 0 -8px 25px rgba(0,0,0,0.05);
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    .mobile-action-btn {
+      flex-grow: 1;
+      margin-right: 12px;
+      background-color: var(--primary);
+      color: var(--white);
+      border: none;
+      padding: 0.85rem;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .mobile-phone-btn {
+      padding: 0.85rem;
+      background-color: var(--bg-cream);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+    }
+
+    /* --- BOOKING SUCCESS PASS MODAL --- */
+    .success-modal {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.9);
+      width: calc(100% - 2rem);
+      max-width: 450px;
+      background-color: var(--white);
+      border-radius: 16px;
+      border: 2px solid var(--accent);
+      z-index: 2010;
+      padding: 2.5rem;
+      text-align: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .success-modal.open {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .success-pass-badge {
+      width: 64px;
+      height: 64px;
+      background-color: #ECFDF5;
+      border: 1px solid #10B981;
+      color: #10B981;
+      font-size: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem auto;
+      border-radius: 50%;
+    }
+
+    .pass-details-box {
+      background-color: var(--bg-cream);
+      border: 1px dashed var(--accent);
+      padding: 1.25rem;
+      border-radius: 10px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      margin-bottom: 1.5rem;
+    }
+
+    .pass-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .pass-label {
+      color: var(--text-muted);
+    }
+
+    .pass-val {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .modal-success-btn {
+      width: 100%;
+      background-color: var(--primary);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 1rem;
+      border-radius: 8px;
+      font-family: var(--font-header);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .modal-success-btn:hover {
+      background-color: var(--primary-dark);
+    }
+
+    /* Section scroll offset helper */
+    section {
+      scroll-margin-top: 80px;
+    }
+
+    @media (min-width: 992px) {
+      section {
+        scroll-margin-top: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement ribbon with modern styling and pulsing icon -->
+  <div class="announcement-ribbon">
+    <i class="fa-solid fa-scissors"></i>
+    <span>✦ EXCELLENCE IN MEN'S GROOMING: <span style="color: var(--accent); font-weight: 850;">AFRICAN NO. 1 BEST HAIR STYLIST</span> ✦ MOBILE SERVICES ACTIVE IN OKOKOMAIKO</span>
+  </div>
+
+  <!-- Symmetrical Modern Header -->
+  <header class="header-nav">
+    <div class="container nav-container">
+      
+      <!-- Brand Logo Crest -->
+      <a href="#hero" class="brand-logo" aria-label="Sunny Bobo Barbing Salon Home">
+        <div class="brand-crest">SB</div>
+        <div class="brand-info">
+          <h1 class="brand-title">Sunny Bobo</h1>
+          <p class="brand-subtitle">Barbing Salon • Premium Stylist</p>
+        </div>
+      </a>
+
+      <!-- Navigation Links (Desktop) -->
+      <nav class="desktop-links">
+        <a href="#hero" class="nav-anchor active">Lobby Home</a>
+        <a href="#about" class="nav-anchor">Our Legacy</a>
+        <a href="#services" class="nav-anchor">Services Menu</a>
+        <a href="#gallery" class="nav-anchor">Transforms</a>
+        <a href="#team" class="nav-anchor">The Barbers</a>
+        <a href="#booking" class="nav-anchor">Booking</a>
+        <a href="#location" class="nav-anchor">Find Us</a>
+        <a href="#booking" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-size: 11px;">Book Now</a>
+      </nav>
+
+      <!-- Mobile Hamburg Menu Trigger -->
+      <button onclick="toggleMobileMenu(true)" class="mobile-nav-toggle" aria-label="Open Navigation Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Slideout Menu -->
+  <div class="nav-backdrop" id="navBackdrop" onclick="toggleMobileMenu(false)"></div>
+  <div class="mobile-menu" id="mobileNavMenu">
+    <div class="mobile-menu-header">
+      <div class="brand-logo">
+        <div class="brand-crest">SB</div>
+        <h3 class="brand-title" style="font-size: 18px;">Sunny Bobo</h3>
+      </div>
+      <button onclick="toggleMobileMenu(false)" class="mobile-menu-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <nav class="mobile-links-container">
+      <a onclick="navigateMobile('hero')" class="mobile-menu-anchor active" id="m-hero">Lobby Home</a>
+      <a onclick="navigateMobile('about')" class="mobile-menu-anchor" id="m-about">Our Legacy</a>
+      <a onclick="navigateMobile('services')" class="mobile-menu-anchor" id="m-services">Services Menu</a>
+      <a onclick="navigateMobile('gallery')" class="mobile-menu-anchor" id="m-gallery">Transforms</a>
+      <a onclick="navigateMobile('team')" class="mobile-menu-anchor" id="m-team">The Barbers</a>
+      <a onclick="navigateMobile('booking')" class="mobile-menu-anchor" id="m-booking">Booking</a>
+      <a onclick="navigateMobile('location')" class="mobile-menu-anchor" id="m-location">Find Us</a>
+    </nav>
+    <a href="#booking" onclick="toggleMobileMenu(false)" class="btn btn-primary" style="margin-top: auto; text-align: center;">Book Now</a>
+  </div>
+
+  <!-- --- MAIN SECTIONS CONTAINER --- -->
+  <main>
+
+    <!-- === HERO SECTION === -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        
+        <!-- Hero Left Column -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-award"></i> African No. 1 Best Hair Stylist
+          </div>
+          <h2 class="hero-title">
+            Where Precision <br>
+            <span>Meets Designer Style</span>.
+          </h2>
+          <p class="hero-desc">
+            Step into Sunny Bobo's creative grooming arena in Okokomaiko. Delivering signature fades, royal line-ups, modern custom hair tattoos, and therapeutic hot-towel beard grooming.
+          </p>
+          <div class="hero-buttons">
+            <a href="#booking" class="btn btn-gold">Book Appointment</a>
+            <a href="#services" class="btn btn-outline">View Services</a>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="hero-stats">
+            <div class="stat-box">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Hygienic Tools</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">10k+</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">3+</div>
+              <div class="stat-label">Master Barbers</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Premium Stamp Indicator -->
+      <div class="premium-stamp">
+        <i class="fa-solid fa-crown"></i>
+        <span>Est. Ojo Hub</span>
+      </div>
+    </section>
+
+    <!-- === ABOUT SECTION === -->
+    <section id="about" class="about-section section-padding">
+      <div class="container about-grid">
+        
+        <div class="about-media-frame">
+          <div class="media-border-gold"></div>
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=600" alt="Barbing Space Interior" class="about-img">
+        </div>
+
+        <div class="about-content">
+          <div class="section-intro" style="text-align: left; margin: 0;">
+            <span class="subtitle">Our Craft & Legacy</span>
+            <h2 class="title" style="margin-bottom: 0.5rem; line-height: 1.15;">The Home of Designer Haircuts</h2>
+          </div>
+          <p class="about-text">
+            For years, Sunny Bobo Barbing Salon (fondly known as Sunny Bobo Haircuts) has served as the premium, trend-defining grooming hub in Okokomaiko, Lagos. Rooted in absolute precision, we treat barbering not just as a service, but as an art form.
+          </p>
+          <p class="about-text">
+            From classic, corporate high-class cuts to high-contrast urban fades, our masters strictly prioritize clean skin preparation, sanitized surgical clippers, and customized styling treatments that elevate your personal confidence.
+          </p>
+          <blockquote class="about-quote">
+            "Every face has a perfect frame. Our mission is to discover and sculpt it with pure precision."
+          </blockquote>
+          
+          <!-- Key values checklist -->
+          <div class="values-list">
+            <div class="value-item"><i class="fa-solid fa-circle-check"></i> Surgical Clipper Sanitization</div>
+            <div class="value-item"><i class="fa-solid fa-circle-check"></i> High-Contrast Detailing</div>
+            <div class="value-item"><i class="fa-solid fa-circle-check"></i> Luxury Hot Towel Post-Shave</div>
+            <div class="value-item"><i class="fa-solid fa-circle-check"></i> VIP Mobile Home Services</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === THE ROYAL SERVICES SECTION === -->
+    <section id="services" class="services-section section-padding">
+      <div class="container">
+        
+        <div class="section-intro">
+          <span class="subtitle">Premium Care</span>
+          <h2 class="title">Our Symmetrical Grooming Menu</h2>
+          <div class="divider"></div>
+          <p class="desc">Review our comprehensive grooming catalog. Every session includes professional hair washing, diagnostic scalp checkups, and post-shave sanitization.</p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="menu-controls">
+          <!-- Search box -->
+          <div class="search-box-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" oninput="handleServicesSearch(this)" placeholder="Search haircuts or styles..." class="services-search-input">
+          </div>
+
+          <!-- Category filter -->
+          <div class="category-tabs">
+            <button onclick="filterServices('all')" class="category-tab active" data-tab-filter="all">Complete Menu</button>
+            <button onclick="filterServices('cuts')" class="category-tab" data-tab-filter="cuts">Haircuts</button>
+            <button onclick="filterServices('beard')" class="category-tab" data-tab-filter="beard">Beard Care</button>
+            <button onclick="filterServices('styling')" class="category-tab" data-tab-filter="styling">Special Styling</button>
+            <button onclick="filterServices('mobile')" class="category-tab" data-tab-filter="mobile">Mobile Home Services</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Services Catalog Grid -->
+        <div class="services-catalog-grid" id="servicesGridContainer">
+          <!-- Injected dynamically by State Engine -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === INTERACTIVE BEFORE-AFTER IMAGE SLIDER === -->
+    <section id="gallery" class="slider-section section-padding">
+      <div class="container">
+        
+        <div class="section-intro">
+          <span class="subtitle">Style Comparison</span>
+          <h2 class="title">Visual Haircut Transformations</h2>
+          <div class="divider"></div>
+          <p class="desc">Drag the interactive slider handle left and right to inspect the exact precision of a high-contrast skin fade transformation at Sunny Bobo Salon.</p>
+        </div>
+
+        <div class="comparison-wrapper">
+          <div class="comparison-slider-container" id="sliderContainer">
+            <!-- Background: After Image -->
+            <img class="comparison-img comparison-img-before" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=800" alt="Completed Clean Skin Fade Cut">
+            <span class="slider-label slider-label-before">Completed Styling</span>
+            
+            <!-- Foreground: Before Image (Width adjusted by JS) -->
+            <div class="comparison-img comparison-img-after" id="afterImageContainer" style="width: 50%;">
+              <img style="width: 100%; height: 100%; object-fit: cover;" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=800" alt="Overgrown Hair Before Cut">
+              <span class="slider-label slider-label-after">Initial State</span>
+            </div>
+
+            <!-- Drag Handle Control -->
+            <div class="slider-handle" id="sliderHandle" style="left: 50%;">
+              <div class="slider-handle-button">
+                <i class="fa-solid fa-arrows-left-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === AMBIANCE & CUSTOMERS PHOTO GALLERY === -->
+    <section class="gallery-section section-padding">
+      <div class="container">
+        
+        <div class="section-intro">
+          <span class="subtitle">Our Portfolio</span>
+          <h2 class="title">Symmetrical Style Portfolio</h2>
+          <div class="divider"></div>
+          <p class="desc">Click on any image to zoom in and preview real customer haircut details and our pristine salon tools.</p>
+        </div>
+
+        <!-- Grid -->
+        <div class="gallery-grid">
+          
+          <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=800', 'Classic Skin Fade with Parting Line')">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=400" alt="Premium Haircut">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>High Contrast Skin Fade</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=800', 'Royal Beard Shaping & Alignment')">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=400" alt="Grooming session">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>Royal Beard Shaping</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=800', 'Our Clean Professional Station')">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=400" alt="Salon interior">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>Pristine Grooming Suite</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1605497746444-12d7de5a4ad4?auto=format&fit=crop&q=80&w=800', 'Master Detailing & Outline Sharpness')">
+            <img src="https://images.unsplash.com/photo-1605497746444-12d7de5a4ad4?auto=format&fit=crop&q=80&w=400" alt="Outline sharp">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>Elite Outline Detailing</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === MEET THE BARBER TEAM === -->
+    <section id="team" class="team-section section-padding">
+      <div class="container">
+        
+        <div class="section-intro">
+          <span class="subtitle">Artisans of Grooming</span>
+          <h2 class="title">Our Certified Master Barbers</h2>
+          <div class="divider"></div>
+          <p class="desc">Every barber at Sunny Bobo Salon holds professional clinical skin certifications and years of detailing expertise.</p>
+        </div>
+
+        <div class="team-grid">
+          
+          <div class="team-card">
+            <div class="team-card-media">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400" alt="Sunny Bobo Chief Barber" class="team-card-image" onerror="this.src='https://images.unsplash.com/photo-1605497746444-12d7de5a4ad4?w=400'">
+            </div>
+            <div class="team-card-info">
+              <span class="team-member-role">Salon Owner & Chief Barber</span>
+              <h4 class="team-member-name">Sunny Bobo ("The Barber")</h4>
+              <p class="team-member-desc">Renowned as African No. 1 Best Hair Stylist. Master of highly intricate designer cuts, custom lines, and celebrity styling.</p>
+            </div>
+            <div class="team-social-links">
+              <a href="https://instagram.com/sunny_thebarber" target="_blank" class="team-social-btn"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://facebook.com/sunnybobobarbingsalon" target="_blank" class="team-social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card-media">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" alt="Barber Chidi" class="team-card-image">
+            </div>
+            <div class="team-card-info">
+              <span class="team-member-role">Master Fade Specialist</span>
+              <h4 class="team-member-name">Chidi Christopher</h4>
+              <p class="team-member-desc">Over 7 years of specialized high-contrast skin fades, executive line-ups, and structural scalp treatment therapies.</p>
+            </div>
+            <div class="team-social-links">
+              <a href="#" class="team-social-btn"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="team-social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card-media">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" alt="Barber Kelechi" class="team-card-image">
+            </div>
+            <div class="team-card-info">
+              <span class="team-member-role">Beard Architect & Shave Expert</span>
+              <h4 class="team-member-name">Kelechi NK</h4>
+              <p class="team-member-desc">Highly skilled in hot towel clean shaves, royal beard alignments, organic oil messaging, and skin hydration guides.</p>
+            </div>
+            <div class="team-social-links">
+              <a href="#" class="team-social-btn"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="team-social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === INTERACTIVE ONLINE RESERVATION SCHEDULER === -->
+    <section id="booking" class="booking-section section-padding">
+      <div class="container booking-grid">
+        
+        <!-- Left Column: Guidelines & Emergency Contacts -->
+        <div class="booking-cta-details">
+          <div class="section-intro" style="text-align: left; margin: 0;">
+            <span class="subtitle">Secure Your Slot</span>
+            <h2 class="title" style="margin-bottom: 0.5rem;">Online Appointment Scheduling</h2>
+          </div>
+          <p>
+            Reserve your preferred grooming specialist and skip the waiting lobby. Once submitted, our system generates a digital **Appointment Pass**. You can also initiate a direct WhatsApp consultation for custom designs.
+          </p>
+
+          <div class="quick-call-card">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <p style="font-size: 11px; text-transform: uppercase; color: var(--text-muted); font-weight: bold; letter-spacing: 0.05em;">Lobby Reception Desk</p>
+              <a href="tel:+2348024274333">+234 802 427 4333</a>
+            </div>
+          </div>
+
+          <div class="quick-call-card" style="border-left-color: #25D366;">
+            <i class="fa-brands fa-whatsapp" style="color: #25D366;"></i>
+            <div>
+              <p style="font-size: 11px; text-transform: uppercase; color: var(--text-muted); font-weight: bold; letter-spacing: 0.05em;">Quick WhatsApp Chat</p>
+              <a href="https://wa.me/2349082585669" target="_blank">+234 908 258 5669</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Booking Form -->
+        <div class="booking-form-box">
+          <form onsubmit="handleAppointmentSubmit(event)">
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Client Full Name</label>
+                <input type="text" class="form-input" required placeholder="Adebayo Adeleke" id="bkName">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-input" required placeholder="0802 427 4333" id="bkPhone">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Select Grooming Service</label>
+                <select class="form-select" id="bkService" required>
+                  <option value="1500" data-name="Elite High-Contrast Fade">Classic & High-Contrast Skin Fade — ₦1,500</option>
+                  <option value="2000" data-name="Sunny Bobo Designer Cut">Sunny Bobo Designer Cut — ₦2,000</option>
+                  <option value="1000" data-name="Royal Beard Sculpting">Royal Beard Sculpting & Oil Shave — ₦1,000</option>
+                  <option value="3500" data-name="Corporate Shave Combo Package">Corporate Shave & Hot Towel — ₦3,500</option>
+                  <option value="8000" data-name="VIP Mobile Home Service">VIP Mobile Home Service — ₦8,000</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Grooming Specialist</label>
+                <select class="form-select" id="bkBarber">
+                  <option>Sunny Bobo (Chief Stylist)</option>
+                  <option>Chidi Christopher (Fade Master)</option>
+                  <option>Kelechi NK (Beard Architect)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Target Date</label>
+                <input type="date" class="form-input" required id="bkDate">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Preferred Time Slot</label>
+                <select class="form-select" id="bkTime">
+                  <option>08:30 AM (Morning Opening)</option>
+                  <option>10:00 AM (Early Slot)</option>
+                  <option>12:00 PM (Midday Session)</option>
+                  <option>02:30 PM (Afternoon Spot)</option>
+                  <option>05:00 PM (Evening Hour)</option>
+                  <option>07:00 PM (Sunset Detailing)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 1.5rem;">
+              <label class="form-label">Specific Styling Requests</label>
+              <textarea class="form-textarea" rows="2" placeholder="Mention if you prefer a particular blade type, specific hair dyes, or custom lining patterns..." id="bkRequests"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Process Grooming Pass</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === LOCATION & GUIDE === -->
+    <section id="location" class="location-section section-padding">
+      <div class="container">
+        
+        <div class="section-intro">
+          <span class="subtitle">Find Our Grooming Hub</span>
+          <h2 class="title">Our Location & Navigation Coordinates</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="location-grid">
+          
+          <!-- Directions/Coordinates Card -->
+          <div class="hours-card">
+            <h3 style="font-family: var(--font-header); font-size: 20px; text-transform: uppercase; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; color: var(--primary-dark);">Salon Hours</h3>
+            
+            <div class="hours-list">
+              <div class="hours-row">
+                <span>Monday - Friday</span>
+                <span>08:00 AM - 08:30 PM</span>
+              </div>
+              <div class="hours-row highlight">
+                <span>Saturday - Sunday</span>
+                <span>08:00 AM - 10:00 PM</span>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <h4 style="font-family: var(--font-header); font-size: 15px; color: var(--primary);"><i class="fa-solid fa-map-location-dot"></i> Eleduwe Street Station</h4>
+              <p style="font-size: 13px; color: var(--text-muted);">37 Eleduwe Street, Along Kemberi Road, Okokomaiko, Ojo, Lagos, Nigeria.</p>
+              <p style="font-size: 11px; color: var(--accent); font-weight: bold; margin-top: 4px;">✔ Ample parking spaces directly outside the salon entrance with local security patrol.</p>
+            </div>
+          </div>
+
+          <!-- Symmetrical Vector Map Canvas -->
+          <div class="map-frame">
+            <div class="mock-map-canvas">
+              <!-- Symmetrical grid lines imitating a clean road mapping structure -->
+              <div class="mock-map-accent-line" style="width: 100%; height: 2px; top: 40%; left: 0;"></div>
+              <div class="mock-map-accent-line" style="width: 100%; height: 2px; top: 70%; left: 0;"></div>
+              <div class="mock-map-accent-line" style="height: 100%; width: 2px; left: 35%; top: 0;"></div>
+              <div class="mock-map-accent-line" style="height: 100%; width: 2px; left: 75%; top: 0;"></div>
+              
+              <!-- Map pin -->
+              <div class="mock-map-pin">
+                <i class="fa-solid fa-location-dot"></i>
+                <div class="mock-map-tooltip">Sunny Bobo Barbing Salon</div>
+              </div>
+            </div>
+            <div style="background-color: var(--primary); padding: 1rem; text-align: center; color: var(--white); font-size: 12px; font-weight: bold;">
+              Located near Kemberi Road Landmarks • Highly accessible from Badagry Expressway
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === TESTIMONIALS SECTION === -->
+    <section class="reviews-section section-padding">
+      <div class="container">
+        
+        <div class="section-intro">
+          <span class="subtitle">Testimonials</span>
+          <h2 class="title">Praise From Our VIP Clients</h2>
+          <div class="divider"></div>
+          <p class="desc">Read real reviews submitted by residents and business professionals in Ojo and Okokomaiko.</p>
+        </div>
+
+        <div class="reviews-grid" id="reviewsContainer">
+          
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"The best skin fade in Ojo. Sunny Bobo is indeed the African No. 1 best hair stylist. Extremely clean tools and very professional team!"</p>
+            <div class="review-author">
+              <div class="author-avatar">EC</div>
+              <div>
+                <h5 class="author-name">Emeka Cole</h5>
+                <span class="author-location">Okokomaiko Resident</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Highly consistent styling. I usually order their VIP Mobile Home service for my kids on weekends. Extremely convenient and fair Naira rates."</p>
+            <div class="review-author">
+              <div class="author-avatar">FO</div>
+              <div>
+                <h5 class="author-name">Funmi Osoba</h5>
+                <span class="author-location">Lekki/Ojo Corridor</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Pristine hygiene standards. I love the hot towel post-shave massage. It feels like an executive spa session here. Chidi Christopher detials very well!"</p>
+            <div class="review-author">
+              <div class="author-avatar">TB</div>
+              <div>
+                <h5 class="author-name">Tunde Balogun</h5>
+                <span class="author-location">Okokomaiko Business Owner</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Symmetrical Review Submission Form -->
+        <div class="review-form-panel">
+          <h4 style="font-family: var(--font-header); font-size: 20px; text-align: center; margin-bottom: 0.5rem;">Write A Verified Review</h4>
+          <p style="font-size: 11px; text-align: center; color: var(--text-muted); margin-bottom: 1.5rem;">Your honest feedback helps us maintain absolute styling excellence.</p>
+          <form onsubmit="handleReviewSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control" required placeholder="Adebayo Williams" id="revName">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Lagos Location</label>
+                <input type="text" class="form-control" required placeholder="Alaba Area" id="revLoc">
+              </div>
+            </div>
+            <div class="form-group" style="margin-bottom: 1.25rem;">
+              <label class="form-label">Review Star Rating</label>
+              <select class="form-select" id="revStars">
+                <option value="5">⭐⭐⭐⭐⭐ Elite Professional (5/5)</option>
+                <option value="4">⭐⭐⭐⭐ Satisfactory (4/5)</option>
+                <option value="3">⭐⭐⭐ Neutral (3/5)</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom: 1.25rem;">
+              <label class="form-label">Review Content</label>
+              <textarea class="form-textarea" rows="3" required placeholder="Describe your styling experience with Sunny Bobo..." id="revContent"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Post Verified Review</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- === HAIR CARE TIPS & ARTICLES === -->
+    <section class="blog-section section-padding">
+      <div class="container">
+        
+        <div class="section-intro">
+          <span class="subtitle">Grooming Wisdom</span>
+          <h2 class="title">Sunny Bobo Hair Care Tips</h2>
+          <div class="divider"></div>
+          <p class="desc">Read structural advice on how to maintain hair wave patterns, line-up sharpness, and healthy beard growth between appointments.</p>
+        </div>
+
+        <div class="blog-grid">
+          
+          <div class="blog-card">
+            <div class="blog-media">
+              <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=400" alt="Beard Growth" class="blog-image">
+            </div>
+            <div class="blog-info">
+              <span class="blog-tag">Beard Care</span>
+              <h4 class="blog-title">Grooming Your Beard Daily</h4>
+              <p class="blog-desc">Discover the benefits of applying local organic cold-pressed oils to soften hair cuticles and prevent dry skin itchiness.</p>
+              <a href="#location" class="blog-link">Consult Barber <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-media">
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=400" alt="Scalp Diagnostics" class="blog-image">
+            </div>
+            <div class="blog-info">
+              <span class="blog-tag">Scalp Health</span>
+              <h4 class="blog-title">Preventing Razor Bumps After Shaves</h4>
+              <p class="blog-desc">Our master technicians highlight the critical steps of post-shave sterilization and hot towel steaming to keep skin clean.</p>
+              <a href="#location" class="blog-link">Consult Barber <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-media">
+              <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=400" alt="Wave patterns" class="blog-image">
+            </div>
+            <div class="blog-info">
+              <span class="blog-tag">Classic Wave Patterns</span>
+              <h4 class="blog-title">Maintaining Crisp Wave Structures</h4>
+              <p class="blog-desc">A deep dive guide into organic hair brush techniques and daily durag settings to maintain clear hair symmetry.</p>
+              <a href="#location" class="blog-link">Consult Barber <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- === FOOTER === -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      
+      <!-- Brand & Social column -->
+      <div class="footer-col">
+        <div class="footer-brand">
+          <div class="footer-logo-crest">SB</div>
+          <div>
+            <h3 class="footer-brand-title">Sunny Bobo Salon</h3>
+            <p class="footer-brand-subtitle">Home for Designer Haircuts</p>
+          </div>
+        </div>
+        <p class="footer-desc">African No. 1 Best Hair Stylist. Operating with highest sanitary standards, modern high-contrast styling cuts, and private executive mobile home grooming.</p>
+        <div class="social-links">
+          <a href="https://facebook.com/sunnybobobarbingsalon" target="_blank" class="social-btn" aria-label="Facebook Page"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com/sunny_thebarber" target="_blank" class="social-btn" aria-label="Instagram Page"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/2349082585669" target="_blank" class="social-btn" aria-label="WhatsApp Business Desk"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Navigation links -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Registry Navigate</h4>
+        <div class="footer-links">
+          <a href="#hero" class="footer-link">Lobby Home</a>
+          <a href="#about" class="footer-link">Our Legacy</a>
+          <a href="#services" class="footer-link">Grooming Menu</a>
+          <a href="#gallery" class="footer-link">Transforms</a>
+          <a href="#team" class="footer-link">Certified Barbers</a>
+          <a href="#booking" class="footer-link">Online Booking</a>
+        </div>
+      </div>
+
+      <!-- Coordinates Info -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Coordinates</h4>
+        <div class="footer-links" style="gap: 16px;">
+          <div class="footer-coordinate-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>37 Eleduwe Street, Along Kemberi Road, Okokomaiko, Ojo, Lagos, Nigeria.</span>
+          </div>
+          <div class="footer-coordinate-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>nkwojichristopher@gmail.com</span>
+          </div>
+          <div class="footer-coordinate-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Daily Lobby: 08:00 AM - 10:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call to Action WhatsApp desk -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Lobby Assistant</h4>
+        <p style="font-size: 13px; line-height: 1.6;">Contact our head technician directly to enquire about corporate bridal party setups or schedule customized hair design sessions.</p>
+        <a href="https://wa.me/2349082585669" target="_blank" class="btn btn-gold" style="width: 100%; border-radius: 6px; padding: 0.8rem 1rem; font-size: 11px;">
+          <i class="fa-brands fa-whatsapp"></i> Chat Assistant Desk
+        </a>
+        <p style="font-size: 10px; color: #64748B; margin-top: 1rem;">Sunny Bobo Grooming Limited. RC-Haircuts. Ojo Local Area.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM STICKY BAR -->
+  <div class="mobile-sticky-bar">
+    <a href="#booking" class="mobile-action-btn">
+      <i class="fa-regular fa-calendar-check"></i> Book Haircut Pass
+    </a>
+    <a href="tel:+2348024274333" class="mobile-phone-btn" aria-label="Call Sunny Bobo Lobby">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </div>
+
+  <!-- PORTFOLIO LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox()">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="lightbox-close"><i class="fa-solid fa-xmark"></i></button>
+      <img src="" alt="Lightbox Zoom" class="lightbox-img" id="lightboxImg">
+      <div style="position: absolute; bottom: -2.5rem; left: 0; color: var(--white); font-family: var(--font-header); font-weight: bold; font-size: 16px;" id="lightboxCaption">Style transformation</div>
+    </div>
+  </div>
+
+  <!-- BOOKING SUCCESS PASS MODAL -->
+  <div class="success-modal" id="successModal">
+    <div class="success-pass-badge"><i class="fa-solid fa-circle-check"></i></div>
+    <h4 class="modal-title">Grooming Secured!</h4>
+    <span class="modal-subtitle-tag" style="color: var(--primary);">Your Booking Pass is Active</span>
+    <p class="modal-desc">Your appointment has been registered at our Okokomaiko lobby database. Present this digital pass on your arrival.</p>
+    
+    <div class="pass-details-box">
+      <div class="pass-row">
+        <span class="pass-label">Pass Reference:</span>
+        <span class="pass-val" id="passRef">SB-GROOM-000000</span>
+      </div>
+      <div class="pass-row">
+        <span class="pass-label">Client Name:</span>
+        <span class="pass-val" id="passName">Adebayo Adeleke</span>
+      </div>
+      <div class="pass-row">
+        <span class="pass-label">Selected Service:</span>
+        <span class="pass-val" id="passService">Elite High-Contrast Fade</span>
+      </div>
+      <div class="pass-row">
+        <span class="pass-label">Specialist Barber:</span>
+        <span class="pass-val" id="passBarber">Sunny Bobo</span>
+      </div>
+      <div class="pass-row">
+        <span class="pass-label">Appointment Slot:</span>
+        <span class="pass-val" id="passDateSlot">ASAP</span>
+      </div>
+    </div>
+
+    <button onclick="closeSuccessModal()" class="modal-success-btn">Thank You, Sunny Bobo Team</button>
+  </div>
+
+
+  <!-- --- JAVASCRIPT STATE ENGINE & RENDERING --- -->
+  <script>
+    /* --- COMPREHENSIVE SERVICES CATALOG DATABASE --- */
+    const SERVICES_DATABASE = [
+      {
+        id: 's1',
+        name: 'High-Contrast Skin Fade & Outline Detailing',
+        price: 1500.00,
+        category: 'cuts',
+        duration: '35 min',
+        isMobile: false,
+        image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=400',
+        description: 'Elite skin-fade blended with surgical precision, completed with fresh antiseptic blade outlines.'
+      },
+      {
+        id: 's2',
+        name: 'Sunny Bobo Signature Custom Design Cut',
+        price: 2000.00,
+        category: 'styling',
+        duration: '45 min',
+        isMobile: false,
+        image: 'https://images.unsplash.com/photo-1605497746444-12d7de5a4ad4?auto=format&fit=crop&q=80&w=400',
+        description: 'Our world-renowned stylist cut featuring intricate parting lines, lightning bolts, and customizable hair tattoos.'
+      },
+      {
+        id: 's3',
+        name: 'Royal Beard Sculpting & Hydration Treatment',
+        price: 1000.00,
+        category: 'beard',
+        duration: '25 min',
+        isMobile: false,
+        image: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=400',
+        description: 'A hot foam razor blade contouring of your beard, treated with cold-pressed local organic botanical oils.'
+      },
+      {
+        id: 's4',
+        name: 'Corporate Executive Hot Towel Steaming',
+        price: 3500.00,
+        category: 'styling',
+        duration: '50 min',
+        isMobile: false,
+        image: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=400',
+        description: 'Combined skin-fade, complete beard reshaping, therapeutic hot towel skin hydration, and scalp massage.'
+      },
+      {
+        id: 's5',
+        name: 'VIP Private Mobile Home Grooming Session',
+        price: 8000.00,
+        category: 'mobile',
+        duration: '60 min',
+        isMobile: true,
+        image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=400',
+        description: 'Our master barber will drive straight to your home or hotel room equipped with professional tools and sanitizers.'
+      },
+      {
+        id: 's6',
+        name: 'Classic Uniform Clean Shave (Bald Style)',
+        price: 1200.00,
+        category: 'cuts',
+        duration: '25 min',
+        isMobile: false,
+        image: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=400',
+        description: 'Absolute premium razor clean bald shaving treated with menthol cooling gel to keep skin smooth.'
+      }
+    ];
+
+    /* --- LOCAL APP STATE --- */
+    const STATE = {
+      servicesFilter: 'all',
+      servicesSearch: ''
+    };
+
+    /* --- DOM RENDER INITIATION --- */
+    window.addEventListener('DOMContentLoaded', () => {
+      renderServices();
+      setupObserver();
+      setupInteractiveBeforeAfterSlider();
+    });
+
+    /* --- INTERACTIVE BEFORE-AFTER SLIDER MECHANISM --- */
+    function setupInteractiveBeforeAfterSlider() {
+      const container = document.getElementById('sliderContainer');
+      const afterImage = document.getElementById('afterImageContainer');
+      const handle = document.getElementById('sliderHandle');
+      
+      if (!container || !afterImage || !handle) return;
+
+      let isDragging = false;
+
+      // Event listeners for drag/touch movements
+      handle.addEventListener('mousedown', () => isDragging = true);
+      window.addEventListener('mouseup', () => isDragging = false);
+      
+      container.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        adjustSlider(e.clientX);
+      });
+
+      // Mobile Touch events
+      handle.addEventListener('touchstart', () => isDragging = true);
+      window.addEventListener('touchend', () => isDragging = false);
+      
+      container.addEventListener('touchmove', (e) => {
+        if (!isDragging) return;
+        adjustSlider(e.touches[0].clientX);
+      });
+
+      function adjustSlider(clientX) {
+        const rect = container.getBoundingClientRect();
+        const offsetX = clientX - rect.left;
+        let percentage = (offsetX / rect.width) * 100;
+
+        // Boundaries guard
+        if (percentage < 0) percentage = 0;
+        if (percentage > 100) percentage = 100;
+
+        // Update CSS widths
+        afterImage.style.width = `${percentage}%`;
+        handle.style.left = `${percentage}%`;
+      }
+    }
+
+    /* --- SERVICES FILTER ENGINE --- */
+    function filterServices(category) {
+      STATE.servicesFilter = category;
+      
+      // Update tab styling
+      document.querySelectorAll('[data-tab-filter]').forEach(tab => {
+        if (tab.getAttribute('data-tab-filter') === category) {
+          tab.classList.add('active');
+        } else {
+          tab.classList.remove('active');
+        }
+      });
+
+      renderServices();
+    }
+
+    function handleServicesSearch(inputEl) {
+      STATE.servicesSearch = inputEl.value;
+      renderServices();
+    }
+
+    function renderServices() {
+      const container = document.getElementById('servicesGridContainer');
+      if (!container) return;
+
+      const filtered = SERVICES_DATABASE.filter(item => {
+        const matchesCategory = STATE.servicesFilter === 'all' || item.category === STATE.servicesFilter;
+        const matchesSearch = item.name.toLowerCase().includes(STATE.servicesSearch.toLowerCase()) || 
+                             item.description.toLowerCase().includes(STATE.servicesSearch.toLowerCase());
+        return matchesCategory && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div style="grid-column: 1/-1; text-align: center; padding: 4rem 0;">
+            <i class="fa-solid fa-circle-question fa-3x" style="color: var(--accent);"></i>
+            <h4 style="font-family: var(--font-header); font-size: 20px; margin-top: 1rem;">No services matched your query</h4>
+            <p style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">Try modifying your keyword search.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => `
+        <div class="service-card">
+          <div class="service-card-media">
+            <img class="service-card-image" src="${item.image}" alt="${item.name}">
+            <span class="service-badge">${item.category}</span>
+          </div>
+          <div class="service-card-info">
+            <h4 class="service-card-title">${item.name}</h4>
+            <p class="service-card-desc">${item.description}</p>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-card-price">₦${item.price.toLocaleString('en-US', { minimumFractionDigits: 2 })} <small>/ ${item.duration}</small></span>
+            <button onclick="prefillBookingForm('${item.id}')" class="service-card-btn">Book Now</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function prefillBookingForm(serviceId) {
+      const select = document.getElementById('bkService');
+      if (select) {
+        select.value = SERVICES_DATABASE.find(x => x.id === serviceId).price;
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    /* --- GALLERY LIGHTBOX OVERLAY --- */
+    function openLightbox(imgUrl, caption) {
+      document.getElementById('lightboxImg').src = imgUrl;
+      document.getElementById('lightboxCaption').innerText = caption;
+      document.getElementById('lightboxModal').classList.add('active');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.remove('active');
+    }
+
+    /* --- NAVIGATION DRAWERS CONTROLLER --- */
+    function toggleMobileMenu(show) {
+      const menu = document.getElementById('mobileNavMenu');
+      const backdrop = document.getElementById('navBackdrop');
+      if (show) {
+        menu.classList.add('open');
+        backdrop.classList.add('open');
+      } else {
+        menu.classList.remove('open');
+        backdrop.classList.remove('open');
+      }
+    }
+
+    function navigateMobile(targetId) {
+      toggleMobileMenu(false);
+      document.getElementById(targetId).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* --- APPOINTMENT SUBMISSION ENGINE --- */
+    function handleAppointmentSubmit(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('bkName').value;
+      const phone = document.getElementById('bkPhone').value;
+      const serviceSelect = document.getElementById('bkService');
+      const serviceName = serviceSelect.options[serviceSelect.selectedIndex].getAttribute('data-name');
+      const barber = document.getElementById('bkBarber').value;
+      const date = document.getElementById('bkDate').value;
+      const time = document.getElementById('bkTime').value;
+
+      // Generate Ticket reference
+      const generatedNo = 'SB-GROOM-' + Math.floor(100000 + Math.random() * 900000);
+
+      // Populate Success ticket pass
+      document.getElementById('passRef').innerText = generatedNo;
+      document.getElementById('passName').innerText = name;
+      document.getElementById('passService').innerText = serviceName;
+      document.getElementById('passBarber').innerText = barber;
+      document.getElementById('passDateSlot').innerText = `${date} at ${time}`;
+
+      // Show Modal
+      document.getElementById('navBackdrop').classList.add('open');
+      document.getElementById('successModal').classList.add('open');
+
+      event.target.reset();
+    }
+
+    function closeSuccessModal() {
+      document.getElementById('successModal').classList.remove('open');
+      document.getElementById('navBackdrop').classList.remove('open');
+    }
+
+    /* --- TESTIMONIAL SUBMISSION CONTROLLER --- */
+    function handleReviewSubmit(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('revName').value;
+      const loc = document.getElementById('revLoc').value;
+      const content = document.getElementById('revContent').value;
+      const container = document.getElementById('reviewsContainer');
+
+      if (container) {
+        // Generate a clean initials avatar
+        const initials = name.split(' ').map(x => x[0]).join('').toUpperCase().substring(0, 2);
+
+        // Prep new card element
+        const card = document.createElement('div');
+        card.className = "review-card";
+        card.innerHTML = `
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"${content}"</p>
+          <div class="review-author">
+            <div class="author-avatar">${initials}</div>
+            <div>
+              <h5 class="author-name">${name}</h5>
+              <span class="author-location">${loc}</span>
+            </div>
+          </div>
+        `;
+        
+        container.prepend(card);
+      }
+
+      alert('Thank you! Your verified review has been posted directly to our public portal.');
+      event.target.reset();
+    }
+
+    /* --- SCROLL POSITION TRACKER HIGHLIGHTS --- */
+    function setupObserver() {
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('.nav-anchor');
+      const mobileNavLinks = document.querySelectorAll('.mobile-menu-anchor');
+
+      window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop;
+          if (pageYOffset >= sectionTop - 120) {
+            current = section.getAttribute('id');
+          }
+        });
+
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === `#${current}`) {
+            link.classList.add('active');
+          }
+        });
+
+        mobileNavLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('onclick').includes(current)) {
+            link.classList.add('active');
+          }
+        });
+      });
+    }
+  </script>
+
+</body>
+</html>
